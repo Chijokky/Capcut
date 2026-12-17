@@ -1,38 +1,17 @@
-ZICKREMIT WEBSITE
+ZICKREMIT WEBSITE — UPDATED LANDING PAGE
 
-Brand: Zickremit
-Offer: CapCut Premium login access
+PLANS: 1 Month ₦3,000 | 3 Months ₦7,500 | 6 Months ₦16,500 | 1 Year ₦34,000.
+Each plan button opens WhatsApp at +2348156600198 with the exact selected package message.
 
-FILES
-- index.html: Website page
-- styles.css: Responsive design and animations
-- script.js: Small JavaScript enhancements
-- assets/: Promotional artwork and privacy-redacted customer delivery screenshot
+ORDER PROCESS: choose a package; request payment details; pay and send receipt; send email address; after confirmation, subscription is processed and login details are sent.
 
-SUBSCRIPTION PLANS
-- 1 Month: ₦3,000
-- 3 Months: ₦7,500
-- 6 Months: ₦16,500
-- 1 Year: ₦34,000
+IMAGES:
+- assets/zickremit-capcut-promo.png: supplied flyer
+- assets/customer-delivery-proof.jpg: privacy-redacted WhatsApp screenshot
+- assets/creator-studio-illustrative.png: illustrative creator image, NOT a customer testimonial
 
-WHATSAPP ORDER FLOW
-Each package button opens WhatsApp to +2348156600198 with a pre-filled message:
-"Hi Zickremit, I want to pay for this [selected package] package."
+To add customer images: obtain permission, hide personal/payment/login details, copy image into assets, then add a <figure class="proof-card"> with image and truthful caption inside proof-carousel in index.html.
 
-CUSTOMER PROCESS
-1. Select a package.
-2. Request payment account details.
-3. Make payment and send the receipt/screenshot.
-4. Send the email address to use for the subscription.
-5. Subscription processing begins after payment confirmation.
+GITHUB PAGES: Upload all files and the complete assets folder to repository root. In GitHub: Settings > Pages > Deploy from a branch > main > /(root) > Save.
 
-GITHUB PAGES DEPLOYMENT
-1. Upload the complete contents of this folder to the root of your GitHub repository.
-2. Ensure index.html is in the repository root.
-3. Commit and push your changes.
-4. In GitHub, open Settings > Pages.
-5. Select Deploy from a branch, choose your main branch and /(root), then Save.
-6. Wait for GitHub Pages to publish your site.
-
-IMPORTANT
-Customer screenshot has been redacted to hide payment identifiers, personal information and login credentials. Confirm you have permission to publish customer-related images. Make sure the account-use arrangement is permitted by the service provider and that customers understand the terms.
+SHARED ACCOUNT DISCLOSURE: This is login access through credentials for a shared account, not a private individual subscription. Other users may have access. The page states one-device use and possible platform restrictions. Check the service provider's terms before selling.
